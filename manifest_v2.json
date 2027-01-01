@@ -27,10 +27,14 @@
   "links": [],
   "downloads": {
     "xmb9": {
-      "version": "1.1.0",
-      "versionCode": 10,
-      "file_name": "flipclock-1.1.0-release.rpk",
+      "version": "1.1.1",
+      "file_name": "downloads/com.bantiaoyu.flipclock.release.1.1.1.rpk",
+      "versionCode": 11,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "翻页性能优化：精简卡片重叠图层、去除翻页阴影叠加，动画更跟手\n单次翻页耗时由 524ms 缩短至 370ms，节奏更干脆利落\n合并全局翻页定时器并减少无效字段刷新，降低卡顿与耗电"
+        },
         {
           "version": "1.1.0",
           "content": "《翻页时钟》V1.1.0：\n1. 翻页时钟新增秒针：升级为时:分:秒六位翻页卡，每秒对齐系统整秒，只翻变化的数字\n2. 第二种圆润大字样式焕新：向右微斜圆润粗体 + 粉紫/蓝紫等连续渐变，分钟变化改为上下滚轮滚动切换、不翻页\n3. 左右滑或点圆点切换两种样式，大字样式内上下滑换 4 套配色；长按 0.75 秒退出，适配手环 9/10/11（不含 Pro）"
@@ -38,10 +42,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.1.0",
-      "versionCode": 10,
-      "file_name": "flipclock-1.1.0-release.rpk",
+      "version": "1.1.1",
+      "file_name": "downloads/com.bantiaoyu.flipclock.release.1.1.1.rpk",
+      "versionCode": 11,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "翻页性能优化：精简卡片重叠图层、去除翻页阴影叠加，动画更跟手\n单次翻页耗时由 524ms 缩短至 370ms，节奏更干脆利落\n合并全局翻页定时器并减少无效字段刷新，降低卡顿与耗电"
+        },
         {
           "version": "1.1.0",
           "content": "《翻页时钟》V1.1.0：\n1. 翻页时钟新增秒针：升级为时:分:秒六位翻页卡，每秒对齐系统整秒，只翻变化的数字\n2. 第二种圆润大字样式焕新：向右微斜圆润粗体 + 粉紫/蓝紫等连续渐变，分钟变化改为上下滚轮滚动切换、不翻页\n3. 左右滑或点圆点切换两种样式，大字样式内上下滑换 4 套配色；长按 0.75 秒退出，适配手环 9/10/11（不含 Pro）"
@@ -49,10 +57,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.1.0",
-      "versionCode": 10,
-      "file_name": "flipclock-1.1.0-release.rpk",
+      "version": "1.1.1",
+      "file_name": "downloads/com.bantiaoyu.flipclock.release.1.1.1.rpk",
+      "versionCode": 11,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "翻页性能优化：精简卡片重叠图层、去除翻页阴影叠加，动画更跟手\n单次翻页耗时由 524ms 缩短至 370ms，节奏更干脆利落\n合并全局翻页定时器并减少无效字段刷新，降低卡顿与耗电"
+        },
         {
           "version": "1.1.0",
           "content": "《翻页时钟》V1.1.0：\n1. 翻页时钟新增秒针：升级为时:分:秒六位翻页卡，每秒对齐系统整秒，只翻变化的数字\n2. 第二种圆润大字样式焕新：向右微斜圆润粗体 + 粉紫/蓝紫等连续渐变，分钟变化改为上下滚轮滚动切换、不翻页\n3. 左右滑或点圆点切换两种样式，大字样式内上下滑换 4 套配色；长按 0.75 秒退出，适配手环 9/10/11（不含 Pro）"
@@ -60,10 +72,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.1.0",
-      "versionCode": 10,
-      "file_name": "flipclock-1.1.0-release.rpk",
+      "version": "1.1.1",
+      "file_name": "downloads/com.bantiaoyu.flipclock.release.1.1.1.rpk",
+      "versionCode": 11,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "翻页性能优化：精简卡片重叠图层、去除翻页阴影叠加，动画更跟手\n单次翻页耗时由 524ms 缩短至 370ms，节奏更干脆利落\n合并全局翻页定时器并减少无效字段刷新，降低卡顿与耗电"
+        },
         {
           "version": "1.1.0",
           "content": "《翻页时钟》V1.1.0：\n1. 翻页时钟新增秒针：升级为时:分:秒六位翻页卡，每秒对齐系统整秒，只翻变化的数字\n2. 第二种圆润大字样式焕新：向右微斜圆润粗体 + 粉紫/蓝紫等连续渐变，分钟变化改为上下滚轮滚动切换、不翻页\n3. 左右滑或点圆点切换两种样式，大字样式内上下滑换 4 套配色；长按 0.75 秒退出，适配手环 9/10/11（不含 Pro）"
@@ -71,10 +87,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.1.0",
-      "versionCode": 10,
-      "file_name": "flipclock-1.1.0-release.rpk",
+      "version": "1.1.1",
+      "file_name": "downloads/com.bantiaoyu.flipclock.release.1.1.1.rpk",
+      "versionCode": 11,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "翻页性能优化：精简卡片重叠图层、去除翻页阴影叠加，动画更跟手\n单次翻页耗时由 524ms 缩短至 370ms，节奏更干脆利落\n合并全局翻页定时器并减少无效字段刷新，降低卡顿与耗电"
+        },
         {
           "version": "1.1.0",
           "content": "《翻页时钟》V1.1.0：\n1. 翻页时钟新增秒针：升级为时:分:秒六位翻页卡，每秒对齐系统整秒，只翻变化的数字\n2. 第二种圆润大字样式焕新：向右微斜圆润粗体 + 粉紫/蓝紫等连续渐变，分钟变化改为上下滚轮滚动切换、不翻页\n3. 左右滑或点圆点切换两种样式，大字样式内上下滑换 4 套配色；长按 0.75 秒退出，适配手环 9/10/11（不含 Pro）"
